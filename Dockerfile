@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-ARG BASE_IMAGE=homebrew/brew
+ARG BASE_IMAGE=ghcr.io/homebrew/brew
 FROM "${BASE_IMAGE}"
 WORKDIR /home/linuxbrew/.linuxbrew/Homebrew
 
