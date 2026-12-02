@@ -4,6 +4,7 @@ ARG BASE_IMAGE=ghcr.io/homebrew/brew
 FROM "${BASE_IMAGE}"
 WORKDIR /home/linuxbrew/.linuxbrew/Homebrew
 
+ENV XDG_CONFIG_HOME=/home/linuxbrew/.config
 ENV HOMEBREW_NO_AUTOREMOVE=1
 ENV HOMEBREW_NO_AUTO_UPDATE=1
 ENV HOMEBREW_NO_INSTALL_FROM_API=1
